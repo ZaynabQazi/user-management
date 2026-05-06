@@ -1,4 +1,38 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# User Management System (Laravel CRUD)
+
+This is a comprehensive User Management System developed as part of my Software Engineering (BSSE) 5th-semester coursework. It features full CRUD operations, image processing, and a search module.
+
+## 🚀 Features
+* **Add User:** Dynamic form with image upload.
+* **User List:** Responsive table showing all records.
+* **Update:** Edit existing user information and pictures.
+* **Delete:** Remove users with automatic image cleanup.
+* **Search:** Quick filtering by Name or Email.
+
+## 📸 Project Screenshots
+
+### 1. Registration Form
+![Registration Form](FORM.PNG)
+
+### 2. User Dashboard (Main List)
+![User Management Dashboard](um.PNG)
+
+### 3. Adding a User
+![Add User](add.PNG)
+
+### 4. Editing User Data
+![Edit User](edit.PNG)
+
+### 5. Searching Records
+![Search Results](Capture.PNG)
+
+### 6. Delete Action
+![Delete User](del.PNG)
+
+## 🛠️ Tech Stack
+* **Framework:** Laravel 12
+* **Frontend:** Bootstrap 5, Blade Templates
+* **Database:** MySQL<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
 <a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
